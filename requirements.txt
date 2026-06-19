@@ -1,0 +1,8 @@
+pandas
+matplotlib
+seaborn
+spacy
+nltk
+vaderSentiment
+gensim
+scikit-learn

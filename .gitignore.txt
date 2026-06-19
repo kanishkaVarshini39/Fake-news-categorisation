@@ -1,0 +1,2 @@
+# Ignore generated intermediate data
+processed_train_test_data.pkl
