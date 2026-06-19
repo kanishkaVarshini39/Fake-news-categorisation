@@ -28,7 +28,7 @@ fake-news-categorization/
 ├── EDA.ipynb                                 # Visual analysis, POS tagging, and NER
 ├── Preprocessing_and_TopicModelling.ipynb    # Text cleaning, sentiment analysis, and token extraction,Unsupervised cluster modeling (LDA/LSI)
 └── model_validation.ipynb                    # Supervised classification and metrics
-'''
+```
 
 ## Execution Order
 
